@@ -1,6 +1,6 @@
 # 🎨 Business Identity Page
 
-A stunning, modern business identity page featuring glassmorphic design with smooth animations and interactive effects. Perfect for showcasing your personal or business brand with style.
+Responsive personal and business identity website with glassmorphic styling, animated interactions, and accessibility features.
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
